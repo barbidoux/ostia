@@ -9,7 +9,7 @@ rust-version.workspace = true
 publish.workspace = true
 
 [dependencies]
-nix = { version = "=0.31.3", features = ["ioctl"] }
+nix = { version = "=0.32.0", features = ["ioctl"] }
 
 [dev-dependencies]
 ostia-traceability = { path = "../traceability" }
